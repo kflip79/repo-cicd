@@ -1,0 +1,12 @@
+name: CI - Workflow                       # nome mostrado no separador Actions
+
+on:                                       # quando corre
+  push:
+    branches: [main]
+
+jobs:
+  build:                      # id do job
+    runs-on: ubuntu-latest    # runner
+    steps:
+      - uses: actions/checkout@v4      # action reutilizável
+      - run: echo "Olá, Actions!"     # comando shell
